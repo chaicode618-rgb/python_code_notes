@@ -27,7 +27,7 @@ d = 698
 e = 432
 
 
-# It is calculations with mathematics
+# There are several types of calculations with mathematics
 
 
 print(d+e)
